@@ -7,19 +7,33 @@ A machine learning system to detect fraudulent transactions in real‑time using
 ## 📁 Repository Structure
 
 01 Cards_Data.csv                   # Card details (type, network, limit, status)
+
 02 Cusmtomer_data.csv               # Customer demographics (age, income, occupation)
+
 03 merchant_table.csv               # Merchant details (category, risk level, rating)
+
 04 Transaction_Data_250k.csv        # Main transactions (250k records)
+
 05 Merging.ipynb                    # Merge all tables into one dataset
+
 06 FeatureEng.ipynb                 # Feature engineering (time, location, tenure)
+
 07 Data_Preperation.ipynb           # Preprocessing and cleaning
+
 08 Training.ipynb                   # Model training (XGBoost)
+
 09 Testing.ipynb                    # Model evaluation on test set
+
 10 Visualisation.ipynb              # Exploratory data analysis
+
 11 Deploy.ipynb                     # Gradio web app deployment
+
 12 Final_model.pkl                  # Trained XGBoost model
+
 13 preprocessor.pkl                 # Fitted preprocessor (scaling + encoding)
+
 14 requirements.txt                 # Python dependencies
+
 15 plots/                           # Visualisation outputs (EDA, feature importance)
 16 README.md                        # This file
 
