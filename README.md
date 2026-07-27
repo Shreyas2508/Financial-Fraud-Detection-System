@@ -59,14 +59,6 @@ The dataset is a synthetic Indian banking transactions dataset from Kaggle, crea
 
 ---
 
-## 🚀 Live Demo
-
-A working version is deployed on Hugging Face Spaces:
-
-https://ShreyasAI-financialfraudfinal.hf.space
-
----
-
 ## 🛠️ How to Run Locally
 
 There are two ways to run this project locally:
