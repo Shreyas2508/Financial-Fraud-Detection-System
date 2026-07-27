@@ -68,15 +68,11 @@ There are two ways to run this project locally:
 If you want to skip the data merging and feature engineering steps and go straight to training/testing:
 
 1. Clone the repository
-   git clone https://github.com/yourusername/financial-fraud-detection.git
-   cd financial-fraud-detection
-
+   
 2. Install dependencies
    pip install -r requirements.txt
 
-3. Open and run these notebooks in order:
-   - Training.ipynb
-   - Testing.ipynb
+3. Open and run this notebook
    - Deploy.ipynb (to launch the web app)
 
 ### Method 2: Full Pipeline (From Raw Data)
@@ -84,14 +80,12 @@ If you want to skip the data merging and feature engineering steps and go straig
 If you want to run the entire pipeline from raw data to deployment:
 
 1. Clone the repository
-   git clone https://github.com/yourusername/financial-fraud-detection.git
-   cd financial-fraud-detection
-
+ 
 2. Install dependencies
    pip install -r requirements.txt
 
 3. Download the raw dataset from Kaggle:
-   https://www.kaggle.com/datasets/your-dataset-link
+   https://www.kaggle.com/datasets/jatinkhandelwal112/indian-financial-fraud-dataset
 
 4. Place the raw CSV files in the project folder:
    - Cards_Data.csv
